@@ -1,13 +1,13 @@
-package br.edu.ifpr.demo;
+package br.edu.ifpr.loja;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DemoApplication {
+public class LojaApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
+		SpringApplication.run(LojaApplication.class, args);
 	}
 
 }
